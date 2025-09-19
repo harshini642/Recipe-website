@@ -1,0 +1,105 @@
+body{
+    background-color: rgb(241, 207, 227);
+}
+
+
+
+
+#head{
+    font-family: "Story Script", sans-serif;
+    font-optical-sizing: auto;
+    position:relative;
+    left:600px;
+    size:30px;
+}
+#sum{
+    position:relative;
+    left:400;
+}
+
+#cake1{
+  font-family: "Story Script", sans-serif;
+    position:relative;
+    left:600px;
+}
+#vanilla{
+    border: 2px solid black;
+    width: 450px;
+    position:relative;
+    left:10px;
+    top:9px;
+}
+
+#list1{
+    border: 2px solid black;
+    width: 450px;
+    position:relative;
+    left:490px;
+    top:-208px;
+}
+#image1{
+    border: 2px solid black;
+    width: 205px;
+    position:relative;
+    left:1000;
+    top:-419;
+}
+#cake2{
+
+    font-family: "Story Script", sans-serif;
+    position:relative;
+    left:600px;
+    top:-400;
+}
+#chocolate{
+    border: 2px solid black;
+    width: 450px;
+    position:relative;
+    left:10px;
+    top:-390;
+}
+#list2{
+    border: 2px solid black;
+    width: 450px;
+    position:relative;
+    left:490px;
+    top:-625px;
+}
+#list20{
+    position:relative;
+    left:725px;
+    top:-825px;
+}
+#image2{
+    border: 2px solid black;
+    width: 215px;
+    position:relative;
+    left:1000;
+    top:-940;
+}
+#Vvid{
+    border: 2px solid black;
+    width: 450px;
+    position:relative;
+    left:10px;
+    top:-800;
+}
+#Cvid{
+    border: 2px solid black;
+    width: 450px;
+    position:relative;
+    left:10px;
+    top:-700;
+}
+#vp{
+  font-family: "TASA Explorer", sans-serif;
+}
+#vi{
+  font-family: "TASA Explorer", sans-serif;
+}
+#cp{
+  font-family: "TASA Explorer", sans-serif;
+}
+#ci{
+  font-family: "TASA Explorer", sans-serif;
+}
